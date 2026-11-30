@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-11-30T19:00:00.4734576Z",
-  "VisitorCount": 5,
+  "LastUpdated": "2026-11-30T19:03:29.0818605Z",
+  "VisitorCount": 4,
   "Visitors": [
     {
       "BadgeNumber": "3",
@@ -25,12 +25,6 @@
       "Company": "Firstenergy",
       "TimeIn": "2026-11-16T13:49:21Z",
       "VisitorName": "Simone Ricci"
-    },
-    {
-      "BadgeNumber": "9",
-      "Company": "W Construction Supply",
-      "TimeIn": "2026-11-30T18:17:44Z",
-      "VisitorName": "Brayden Kirk"
     }
   ]
 }
