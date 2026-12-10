@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-10T17:45:03.6706825Z",
-  "VisitorCount": 10,
+  "LastUpdated": "2026-12-10T17:47:13.2640969Z",
+  "VisitorCount": 4,
   "Visitors": [
     {
       "BadgeNumber": "3",
@@ -25,42 +25,6 @@
       "Company": "Firstenergy",
       "TimeIn": "2026-11-16T13:49:21Z",
       "VisitorName": "Simone Ricci"
-    },
-    {
-      "BadgeNumber": "18",
-      "Company": "Hammer and steel",
-      "TimeIn": "2026-12-07T17:52:49Z",
-      "VisitorName": "Orlando Chatman"
-    },
-    {
-      "BadgeNumber": "11",
-      "Company": "Walter P Moore",
-      "TimeIn": "2026-12-08T13:25:04Z",
-      "VisitorName": "Weijie Liu"
-    },
-    {
-      "BadgeNumber": "21",
-      "Company": "Turner",
-      "TimeIn": "2026-12-10T13:08:42Z",
-      "VisitorName": "Michael Kepich"
-    },
-    {
-      "BadgeNumber": "11",
-      "Company": "Michels",
-      "TimeIn": "2026-12-10T14:42:40Z",
-      "VisitorName": "David Sutfin"
-    },
-    {
-      "BadgeNumber": "12",
-      "Company": "Michels",
-      "TimeIn": "2026-12-10T14:44:20Z",
-      "VisitorName": "Sohaib Akbar"
-    },
-    {
-      "BadgeNumber": "20",
-      "Company": "michels",
-      "TimeIn": "2026-12-10T16:46:09Z",
-      "VisitorName": "brian carey"
     }
   ]
 }
