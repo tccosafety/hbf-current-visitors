@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-11T15:55:02.4861305Z",
-  "VisitorCount": 6,
+  "LastUpdated": "2026-12-11T15:58:41.5119126Z",
+  "VisitorCount": 5,
   "Visitors": [
     {
       "BadgeNumber": "21",
@@ -31,12 +31,6 @@
       "Company": "Armor Guys",
       "TimeIn": "2026-12-11T14:21:06Z",
       "VisitorName": "Mark Whims"
-    },
-    {
-      "BadgeNumber": "30",
-      "Company": "State of Ohio",
-      "TimeIn": "2026-12-11T15:08:20Z",
-      "VisitorName": "Amy Jones"
     }
   ]
 }
