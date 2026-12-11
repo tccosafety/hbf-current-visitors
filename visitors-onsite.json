@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-11T14:20:03.3174777Z",
-  "VisitorCount": 4,
+  "LastUpdated": "2026-12-11T14:22:44.3732127Z",
+  "VisitorCount": 5,
   "Visitors": [
     {
       "BadgeNumber": "21",
@@ -25,6 +25,12 @@
       "Company": "Collier utility services",
       "TimeIn": "2026-12-11T13:45:00Z",
       "VisitorName": "Joe Chapic"
+    },
+    {
+      "BadgeNumber": "22",
+      "Company": "Armor Guys",
+      "TimeIn": "2026-12-11T14:21:06Z",
+      "VisitorName": "Mark Whims"
     }
   ]
 }
