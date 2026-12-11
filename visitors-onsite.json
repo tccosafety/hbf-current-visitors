@@ -1,25 +1,7 @@
 {
-  "LastUpdated": "2026-12-11T16:50:04.1882062Z",
-  "VisitorCount": 4,
+  "LastUpdated": "2026-12-11T16:51:50.3045475Z",
+  "VisitorCount": 1,
   "Visitors": [
-    {
-      "BadgeNumber": "21",
-      "Company": "Turner",
-      "TimeIn": "2026-12-10T13:08:42Z",
-      "VisitorName": "Michael Kepich"
-    },
-    {
-      "BadgeNumber": "11",
-      "Company": "Michels",
-      "TimeIn": "2026-12-10T14:42:40Z",
-      "VisitorName": "David Sutfin"
-    },
-    {
-      "BadgeNumber": "12",
-      "Company": "Michels",
-      "TimeIn": "2026-12-10T14:44:20Z",
-      "VisitorName": "Sohaib Akbar"
-    },
     {
       "BadgeNumber": "22",
       "Company": "Armor Guys",
