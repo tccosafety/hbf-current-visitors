@@ -1,5 +1,12 @@
 {
-  "LastUpdated": "2026-12-15T14:15:02.8734637Z",
-  "VisitorCount": 0,
-  "Visitors": []
+  "LastUpdated": "2026-12-15T14:20:02.2036508Z",
+  "VisitorCount": 1,
+  "Visitors": [
+    {
+      "BadgeNumber": "30",
+      "Company": "Kle",
+      "TimeIn": "2026-12-15T14:18:48Z",
+      "VisitorName": "James Moore"
+    }
+  ]
 }
