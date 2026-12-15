@@ -1,30 +1,5 @@
 {
-  "LastUpdated": "2026-12-15T18:10:03.2685097Z",
-  "VisitorCount": 4,
-  "Visitors": [
-    {
-      "BadgeNumber": "25",
-      "Company": "Fire department",
-      "TimeIn": "2026-12-15T17:23:48Z",
-      "VisitorName": "Brad Smith"
-    },
-    {
-      "BadgeNumber": "11",
-      "Company": "OH - Brook Park FD",
-      "TimeIn": "2026-12-15T17:24:06Z",
-      "VisitorName": "Joshua Clark"
-    },
-    {
-      "BadgeNumber": "21",
-      "Company": "Brook park fire",
-      "TimeIn": "2026-12-15T17:26:22Z",
-      "VisitorName": "Eric Fike"
-    },
-    {
-      "BadgeNumber": "24",
-      "Company": "Brook park fire",
-      "TimeIn": "2026-12-15T17:26:56Z",
-      "VisitorName": "Nick Dieter"
-    }
-  ]
+  "LastUpdated": "2026-12-15T18:12:00.6245280Z",
+  "VisitorCount": 0,
+  "Visitors": []
 }
