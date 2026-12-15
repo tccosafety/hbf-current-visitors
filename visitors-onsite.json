@@ -1,5 +1,18 @@
 {
-  "LastUpdated": "2026-12-15T17:22:05.8662308Z",
-  "VisitorCount": 0,
-  "Visitors": []
+  "LastUpdated": "2026-12-15T17:25:03.2404019Z",
+  "VisitorCount": 2,
+  "Visitors": [
+    {
+      "BadgeNumber": "25",
+      "Company": "Fire department",
+      "TimeIn": "2026-12-15T17:23:48Z",
+      "VisitorName": "Brad Smith"
+    },
+    {
+      "BadgeNumber": "11",
+      "Company": "OH - Brook Park FD",
+      "TimeIn": "2026-12-15T17:24:06Z",
+      "VisitorName": "Joshua Clark"
+    }
+  ]
 }
