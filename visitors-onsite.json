@@ -1,12 +1,24 @@
 {
-  "LastUpdated": "2026-12-16T20:20:02.3899985Z",
-  "VisitorCount": 1,
+  "LastUpdated": "2026-12-16T20:24:18.6332103Z",
+  "VisitorCount": 3,
   "Visitors": [
     {
       "BadgeNumber": "12",
       "Company": "Infrasense",
       "TimeIn": "2026-12-16T20:14:13Z",
       "VisitorName": "Parker Aubin"
+    },
+    {
+      "BadgeNumber": "12",
+      "Company": "Infrasense",
+      "TimeIn": "2026-12-16T20:22:44Z",
+      "VisitorName": "Hassabalkerim Mahamat"
+    },
+    {
+      "BadgeNumber": "20",
+      "Company": "Infrasense",
+      "TimeIn": "2026-12-16T20:23:52Z",
+      "VisitorName": "Finley Wolff"
     }
   ]
 }
