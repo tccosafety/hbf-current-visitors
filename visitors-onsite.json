@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-17T13:45:02.6666343Z",
-  "VisitorCount": 3,
+  "LastUpdated": "2026-12-17T13:46:57.5201047Z",
+  "VisitorCount": 5,
   "Visitors": [
     {
       "BadgeNumber": "12",
@@ -19,6 +19,18 @@
       "Company": "Infrasense",
       "TimeIn": "2026-12-16T20:23:52Z",
       "VisitorName": "Finley Wolff"
+    },
+    {
+      "BadgeNumber": "26",
+      "Company": "Versatile",
+      "TimeIn": "2026-12-17T13:45:21Z",
+      "VisitorName": "Nikolai Suvorov"
+    },
+    {
+      "BadgeNumber": "29",
+      "Company": "Versatile",
+      "TimeIn": "2026-12-17T13:45:37Z",
+      "VisitorName": "Ben Skoog"
     }
   ]
 }
