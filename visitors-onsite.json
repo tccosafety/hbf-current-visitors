@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-17T17:50:02.1144138Z",
-  "VisitorCount": 6,
+  "LastUpdated": "2026-12-17T17:53:52.7901922Z",
+  "VisitorCount": 3,
   "Visitors": [
     {
       "BadgeNumber": "12",
@@ -19,24 +19,6 @@
       "Company": "Infrasense",
       "TimeIn": "2026-12-16T20:23:52Z",
       "VisitorName": "Finley Wolff"
-    },
-    {
-      "BadgeNumber": "30",
-      "Company": "Independence Excavating, Inc.",
-      "TimeIn": "2026-12-17T16:53:41Z",
-      "VisitorName": "Aaron Pankratz"
-    },
-    {
-      "BadgeNumber": "23",
-      "Company": "Independence Excavating",
-      "TimeIn": "2026-12-17T16:53:41Z",
-      "VisitorName": "Leo Slansky"
-    },
-    {
-      "BadgeNumber": "4",
-      "Company": "Independence",
-      "TimeIn": "2026-12-17T16:53:49Z",
-      "VisitorName": "Matthew Gillilan"
     }
   ]
 }
