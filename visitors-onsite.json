@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-18T12:45:02.5242459Z",
-  "VisitorCount": 3,
+  "LastUpdated": "2026-12-18T12:50:02.4110379Z",
+  "VisitorCount": 4,
   "Visitors": [
     {
       "BadgeNumber": "12",
@@ -19,6 +19,12 @@
       "Company": "Infrasense",
       "TimeIn": "2026-12-16T20:23:52Z",
       "VisitorName": "Finley Wolff"
+    },
+    {
+      "BadgeNumber": "4",
+      "Company": "Crane inspection",
+      "TimeIn": "2026-12-18T12:49:37Z",
+      "VisitorName": "Bob. Jones N/A"
     }
   ]
 }
