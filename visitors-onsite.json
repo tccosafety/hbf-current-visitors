@@ -1,12 +1,18 @@
 {
-  "LastUpdated": "2026-12-23T14:30:05.1754510Z",
-  "VisitorCount": 1,
+  "LastUpdated": "2026-12-23T14:34:35.9085361Z",
+  "VisitorCount": 2,
   "Visitors": [
     {
       "BadgeNumber": "28",
       "Company": "University Hospital",
       "TimeIn": "2026-12-23T12:56:30Z",
       "VisitorName": "Justo Delgado"
+    },
+    {
+      "BadgeNumber": "26",
+      "Company": "SITECH Ohio",
+      "TimeIn": "2026-12-23T14:32:59Z",
+      "VisitorName": "Steven Lucas"
     }
   ]
 }
