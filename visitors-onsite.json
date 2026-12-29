@@ -1,18 +1,5 @@
 {
-  "LastUpdated": "2026-12-29T18:55:02.2008331Z",
-  "VisitorCount": 2,
-  "Visitors": [
-    {
-      "BadgeNumber": "11",
-      "Company": "Burkshire construction",
-      "TimeIn": "2026-12-29T14:28:37Z",
-      "VisitorName": "Kyle Burkey"
-    },
-    {
-      "BadgeNumber": "12",
-      "Company": "Bci",
-      "TimeIn": "2026-12-29T14:28:56Z",
-      "VisitorName": "Jeff Ratkosky"
-    }
-  ]
+  "LastUpdated": "2026-12-29T18:59:32.2971923Z",
+  "VisitorCount": 0,
+  "Visitors": []
 }
