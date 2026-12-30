@@ -1,18 +1,12 @@
 {
-  "LastUpdated": "2026-12-30T19:40:02.1944355Z",
-  "VisitorCount": 2,
+  "LastUpdated": "2026-12-30T19:44:06.9873086Z",
+  "VisitorCount": 1,
   "Visitors": [
     {
       "BadgeNumber": "30",
       "Company": "Straub Surveying",
       "TimeIn": "2026-12-30T13:18:55Z",
       "VisitorName": "Kai Kallio"
-    },
-    {
-      "BadgeNumber": "9",
-      "Company": "ECS Midwest",
-      "TimeIn": "2026-12-30T13:50:13Z",
-      "VisitorName": "Jeffery Palmateer"
     }
   ]
 }
