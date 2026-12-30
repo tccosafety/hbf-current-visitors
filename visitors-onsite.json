@@ -1,6 +1,6 @@
 {
-  "LastUpdated": "2026-12-30T18:25:02.4178176Z",
-  "VisitorCount": 3,
+  "LastUpdated": "2026-12-30T18:27:32.3159244Z",
+  "VisitorCount": 2,
   "Visitors": [
     {
       "BadgeNumber": "30",
@@ -13,12 +13,6 @@
       "Company": "ECS Midwest",
       "TimeIn": "2026-12-30T13:50:13Z",
       "VisitorName": "Jeffery Palmateer"
-    },
-    {
-      "BadgeNumber": "15",
-      "Company": "G & D Fab/ Cleveland Crane",
-      "TimeIn": "2026-12-30T16:24:43Z",
-      "VisitorName": "Gordon Loader"
     }
   ]
 }
