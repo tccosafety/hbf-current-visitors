@@ -1,5 +1,12 @@
 {
-  "LastUpdated": "2026-12-30T13:15:02.4047228Z",
-  "VisitorCount": 0,
-  "Visitors": []
+  "LastUpdated": "2026-12-30T13:20:03.5937718Z",
+  "VisitorCount": 1,
+  "Visitors": [
+    {
+      "BadgeNumber": "30",
+      "Company": "Straub Surveying",
+      "TimeIn": "2026-12-30T13:18:55Z",
+      "VisitorName": "Kai Kallio"
+    }
+  ]
 }
